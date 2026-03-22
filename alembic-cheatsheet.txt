@@ -1,0 +1,9 @@
+Command - Use
+alembic init "name" - create a new alembic directory and its ini file.
+alembic revision -m "description" - Create a new revision that will make some changes to the database.
+alembic current - get the id of the last revision executed or in place.
+alembic head - get the id of the last revision created (it can or cannot be executed).
+alembic upgrade "revision_id" - upgrade the revision with the provided id and push the changes to the database.
+alembic downgrade "revision_id" - downgrade the revision with the provided id and remove the changes from the database.
+alembic downgrade -1 - rollback to last 1 revision
+alembic upgrade +1 - upgrade only previous 1 revision
